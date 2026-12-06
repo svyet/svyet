@@ -12,7 +12,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=22&duration=2500&pause=1200&color=B81D3A&center=true&vCenter=true&width=600&height=45&lines=SOFTWARE+DEVELOPER;PRODUCT+BUILDER" alt="Typing Animation" />
 
 <p>
-  📩 <a href="mailto:noortayyabatwork27@gmail.com">noortayyabatwork27@gmail.com</a> &nbsp;&nbsp;|&nbsp;&nbsp; 📌 <a href="https://www.pinterest.com/svyet_/">svyet_ at Pinterest</a>
+  📩 <a href="mailto:noortayyabatwork27@gmail.com">noortayyabatwork27@gmail.com</a> &nbsp;&nbsp;|&nbsp;&nbsp; 📌 <a href="https://www.pinterest.com/svyet_/">svyet_ at Pinterest</a> &nbsp;&nbsp;|&nbsp;&nbsp; 💼 <a href="https://www.linkedin.com/in/noor-tayyaba-a-971611454/">Noor Tayyaba on LinkedIn</a>
 </p>
 
 <h3>✦ About me</h3>
