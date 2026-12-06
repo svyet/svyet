@@ -38,5 +38,34 @@ Hello There! *I'm Noor Tayyaba*, a **Frontend Engineer and Full-Stack Digital Pr
 <br clear="both"/>
 
 <div align="center">
+
+<h3>✦ Stack</h3>
+
+<p>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5" target="_blank"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" alt="HTML5" /></a>&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3" target="_blank"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" alt="CSS3" /></a>&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript" target="_blank"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" alt="JavaScript" /></a>&nbsp;
+  <a href="https://www.php.net/" title="PHP" target="_blank"><img src="https://skillicons.dev/icons?i=php&theme=dark" width="48" alt="PHP" /></a>&nbsp;
+  <a href="https://firebase.google.com/" title="Firebase" target="_blank"><img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="48" alt="Firebase" /></a>&nbsp;
+  <a href="https://www.python.org/" title="Python" target="_blank"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" alt="Python" /></a>&nbsp;
+  <a href="https://git-scm.com/" title="Git" target="_blank"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" alt="Git" /></a>&nbsp;
+  <a href="https://github.com/" title="GitHub" target="_blank"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" alt="GitHub" /></a>&nbsp;
+  <a href="https://supabase.com/" title="Supabase" target="_blank"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="48" alt="Supabase" /></a>&nbsp;
+  <a href="https://www.mysql.com/" title="MySQL" target="_blank"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="48" alt="MySQL" /></a>&nbsp;
+  <a href="https://vercel.com/" title="Vercel" target="_blank"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="48" alt="Vercel" /></a>&nbsp;
+  <a href="https://www.netlify.com/" title="Netlify" target="_blank"><img src="https://skillicons.dev/icons?i=netlify&theme=dark" width="48" alt="Netlify" /></a>
+</p>
+
+<h3>✦ Learning</h3>
+
+<p>
+  <a href="https://react.dev/" title="React" target="_blank"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" alt="React" /></a>&nbsp;
+  <a href="https://nodejs.org/" title="Node.js" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" alt="Node.js" /></a>&nbsp;
+  <a href="https://flutter.dev/" title="Flutter" target="_blank"><img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="48" alt="Flutter" /></a>&nbsp;
+  <a href="https://www.mongodb.com/" title="MongoDB" target="_blank"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="48" alt="MongoDB" /></a>
+</p>
+
+<br/>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0b0a,50:3b1f14,100:800020&height=65&section=footer" width="100%" />
 </div>
