@@ -1,28 +1,21 @@
 <div align="center">
-
-<!-- Top Thin Burgundy, Brown & Black Gradient Border Header -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0b0a,50:3b1f14,100:800020&height=75&section=header" width="100%" />
-
-</div>
 
 <br/>
 
-<!-- Side-by-Side Layout -->
-<table width="100%" style="border: none;">
-  <tr>
-    <td align="left" style="border: none; vertical-align: middle;">
-      <h2>Hi there, I'm Noor Tayyaba 👋</h2>
-      <p>Software Developer & Product Builder based in Lahore, Pakistan.</p>
-    </td>
-    <td align="right" style="border: none; vertical-align: middle;" width="150">
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam/animated-fluent-emojis/master/Emojis/Smilies/Laptop.png" alt="Laptop" width="90" />
-    </td>
-  </tr>
-</table>
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=44&duration=1&pause=999999&color=E6D5C3&center=true&vCenter=true&repeat=false&width=700&height=70&lines=NOOR+TAYYABA" alt="NOOR TAYYABA" />
 
-<div align="center">
+<br/>
 
-<!-- Bottom Thin Burgundy, Brown & Black Gradient Border Footer -->
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=20&duration=2500&pause=1200&color=B81D3A&center=true&vCenter=true&width=550&height=40&lines=SOFTWARE+DEVELOPER;PRODUCT+BUILDER" alt="Typing Animation" />
+
+<br/>
+
+<p style="font-size: 15px;">
+  ✉️ <a href="mailto:noortayyabatwork27@gmail.com" style="color: #E6D5C3; text-decoration: none;">noortayyabatwork27@gmail.com</a> &nbsp;&nbsp;|&nbsp;&nbsp; 📌 <a href="https://www.pinterest.com/svyet_/" style="color: #E6D5C3; text-decoration: none;">svyet_ at Pinterest</a>
+</p>
+
+<br/>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0b0a,50:3b1f14,100:800020&height=65&section=footer" width="100%" />
-
 </div>
