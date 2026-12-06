@@ -1,4 +1,6 @@
 <div align="center">
+<img src="https://i.ibb.co/FbkGWtK5/Hiromi-Higuruma-4k-pc-wallpaper-1-1.jpg" width="100%" height="200" alt="Profile Banner" style="object-fit: cover;" />
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0b0a,50:3b1f14,100:800020&height=75&section=header" width="100%" />
 
 <br/>
